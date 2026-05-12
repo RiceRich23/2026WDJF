@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>アラームアプリ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="clock-section">
+      <div id="current-time" class="current-time">00:00:00</div>
+      <div id="current-date" class="current-date"></div>
+    </div>
+
+    <div class="alarm-set-section">
+      <h2>アラームを設定</h2>
+      <div class="input-row">
+        <input type="time" id="alarm-time" class="time-input" />
+        <input type="text" id="alarm-label" class="label-input" placeholder="ラベル（任意）" />
+        <button id="add-btn" class="add-btn">追加</button>
+      </div>
+    </div>
+
+    <div class="alarm-list-section">
+      <h2>アラーム一覧</h2>
+      <ul id="alarm-list" class="alarm-list">
+        <li class="empty-msg">アラームがありません</li>
+      </ul>
+    </div>
+  </div>
+
+  <div id="ring-overlay" class="ring-overlay hidden">
+    <div class="ring-box">
+      <div class="ring-icon">⏰</div>
+      <div id="ring-label" class="ring-label">アラーム！</div>
+      <div id="ring-time" class="ring-time"></div>
+      <button id="stop-btn" class="stop-btn">止める</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
